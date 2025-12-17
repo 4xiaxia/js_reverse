@@ -65,7 +65,7 @@ lml==0.0.9
 logzero==1.5.0
 lxml==4.5.0
 MarkupSafe==1.1.1
-mitmproxy==5.0.1
+mitmproxy==12.1.2
 mss==4.0.3
 mysqlclient==1.4.6
 ndg-httpsclient==0.5.1
